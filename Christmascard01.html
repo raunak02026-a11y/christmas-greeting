@@ -1,0 +1,389 @@
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas 🎄</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+ min-height:100vh;
+ font-family:Georgia,serif;
+ color:white;
+ background:
+ radial-gradient(ellipse at 50% 15%,#24415d,transparent 60%),
+ linear-gradient(145deg,#020817,#0b2038,#10152b);
+ overflow-x:hidden;
+ padding:25px 12px 40px;
+}
+
+.snow{
+ position:fixed;
+ top:-20px;
+ color:white;
+ pointer-events:none;
+ z-index:10;
+ animation:fall linear infinite;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) translateX(70px) rotate(360deg)}
+}
+
+.stars{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 20% 30%,white,transparent),
+ radial-gradient(2px 2px at 70% 20%,#ffe5a1,transparent),
+ radial-gradient(2px 2px at 40% 75%,white,transparent);
+ background-size:180px 180px;
+ opacity:.6;
+ animation:twinkle 3s infinite alternate;
+}
+@keyframes twinkle{to{opacity:.2}}
+
+.card{
+ position:relative;
+ z-index:2;
+ max-width:490px;
+ margin:auto;
+ text-align:center;
+ padding:25px 20px;
+ border:1px solid #d9ae55;
+ border-radius:25px;
+ background:linear-gradient(145deg,#102a3eee,#091526f5);
+ box-shadow:0 0 35px #e5b64b44,0 20px 60px #0009;
+ overflow:hidden;
+}
+
+.top{
+ color:#eacb7b;
+ font-size:12px;
+ letter-spacing:4px;
+ margin-bottom:18px;
+}
+
+h1{
+ font-size:clamp(42px,11vw,62px);
+ line-height:1.1;
+ color:#ffdf91;
+ text-shadow:0 0 12px #e7a72c,0 0 30px #ffbd45;
+ animation:shine 2s infinite alternate;
+}
+@keyframes shine{to{filter:brightness(1.5)}}
+
+.subtitle{margin-top:15px;color:#e5dfd0;font-size:17px}
+
+.lights{display:flex;justify-content:space-around;padding:15px 0}
+.lights span{
+ width:11px;height:11px;border-radius:50%;
+ background:#ffd45f;
+ box-shadow:0 0 15px currentColor;
+ animation:blink .7s infinite alternate;
+}
+.lights span:nth-child(2){background:#ff4444;animation-delay:.3s}
+.lights span:nth-child(3){background:#5aff9a;animation-delay:.5s}
+.lights span:nth-child(4){background:#6abaff;animation-delay:.8s}
+@keyframes blink{to{opacity:.3}}
+
+.scene{
+ height:220px;
+ position:relative;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ margin:5px 0;
+}
+.tree{
+ font-size:150px;
+ filter:drop-shadow(0 0 20px #f4c64d);
+ animation:sway 3s ease-in-out infinite;
+}
+@keyframes sway{
+ 0%,100%{transform:rotate(-3deg)}
+ 50%{transform:rotate(3deg)}
+}
+.santa{
+ position:absolute;left:0;bottom:10px;
+ font-size:65px;
+ animation:bounce 2.5s infinite;
+}
+.snowman{
+ position:absolute;right:0;bottom:10px;
+ font-size:65px;
+ animation:bounce 3s infinite;
+}
+@keyframes bounce{50%{transform:translateY(-12px)}}
+
+.name{
+ font-size:31px;
+ font-weight:bold;
+ color:#ffdc81;
+ margin:12px 0;
+ text-shadow:0 0 15px #d69c37;
+ overflow-wrap:anywhere;
+}
+
+.message{
+ color:#e5e9ee;
+ font-size:16px;
+ line-height:1.8;
+ margin:15px 0;
+}
+
+input{
+ width:100%;
+ padding:15px;
+ margin:15px 0 10px;
+ border:1px solid #e8c36d;
+ border-radius:30px;
+ background:#071423;
+ color:white;
+ text-align:center;
+ font-size:16px;
+ outline:none;
+}
+input:focus{box-shadow:0 0 15px #edc66b}
+
+button{
+ padding:13px 19px;
+ border:none;
+ border-radius:30px;
+ font-size:15px;
+ font-weight:bold;
+ margin:6px 3px;
+ cursor:pointer;
+ transition:.3s;
+}
+button:hover{transform:scale(1.06)}
+
+.gold{
+ background:linear-gradient(135deg,#ffeb9b,#d79a25);
+ color:#33220a;
+ box-shadow:0 0 15px #e7b74788;
+}
+.red{
+ background:linear-gradient(135deg,#ff5757,#a90024);
+ color:white;
+ box-shadow:0 0 15px #e5264688;
+}
+
+.wish{
+ padding:17px 12px;
+ margin-top:18px;
+ border:1px solid #d7ae59;
+ border-radius:17px;
+ background:#ffffff0b;
+ color:#ffe6ae;
+ line-height:1.8;
+}
+#wishText{
+ font-size:17px;
+ min-height:65px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ animation:appear .5s ease;
+}
+@keyframes appear{
+ from{opacity:0;transform:translateY(12px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+#wishCount{
+ font-size:12px;
+ color:#c9b78a;
+ margin-top:8px;
+ letter-spacing:2px;
+}
+
+.gifts{font-size:30px;margin:12px;animation:bounce 2s infinite}
+
+.footer{
+ margin-top:25px;
+ color:#c4b58d;
+ font-size:12px;
+ letter-spacing:2px;
+ line-height:2;
+}
+
+</style>
+</head>
+
+<body>
+<div class="stars"></div>
+
+<div class="card">
+
+<div class="top">✦ ✧ SEASON'S GREETINGS ✧ ✦</div>
+
+<div style="font-size:27px;color:#ffdf87">❄️ ✨ ❄️</div>
+
+<h1>Merry<br>Christmas!</h1>
+
+<div class="subtitle">A little Christmas magic for</div>
+
+<div class="lights">
+<span></span><span></span><span></span><span></span>
+</div>
+
+<div class="scene">
+<div class="santa">🎅</div>
+<div class="tree">🎄</div>
+<div class="snowman">☃️</div>
+</div>
+
+<div style="color:#ffe3a0">A special greeting for</div>
+
+<div class="name" id="person">Someone Special ❤️</div>
+
+<div class="message">
+May your Christmas sparkle with love,<br>
+your heart glow with happiness,<br>
+and your days be filled with beautiful<br>
+memories and endless joy.
+</div>
+
+<div class="gifts">🎁 ✨ 🎁</div>
+
+<input id="nameInput"
+placeholder="Enter your name here..."
+maxlength="35">
+
+<div>
+<button class="gold" onclick="changeName()">
+✨ Change Name
+</button>
+</div>
+
+<div class="wish">
+<div id="wishText">
+❤️ May your Christmas sparkle with love,
+happiness and endless smiles!
+</div>
+
+<div id="wishCount">Wish 1 / 7</div>
+
+<button class="gold" onclick="changeWish()">
+🔄 Change Wish
+</button>
+</div>
+
+<div style="margin-top:12px">
+<button class="red" onclick="shareCard()">
+↗ Share Card
+</button>
+</div>
+
+<div class="footer">
+MADE WITH ❤️ AND CHRISTMAS MAGIC
+<br>
+❄️ MERRY CHRISTMAS 2026 ❄️
+</div>
+
+</div>
+
+<script>
+
+// 7 CHRISTMAS WISHES
+
+const wishes=[
+"❤️ May your Christmas sparkle with love, happiness and endless smiles!",
+"🎄 May all your dreams come true and your life shine with joy!",
+"✨ Wishing you magical moments and beautiful memories this Christmas!",
+"🎁 May your life always be full of blessings, love and laughter!",
+"❄️ Sending you warmth, peace and unlimited Christmas happiness!",
+"🌟 May every new day bring you new hopes and wonderful surprises!",
+"❤️ Stay blessed, keep smiling and keep shining. Merry Christmas!"
+];
+
+let currentWish=0;
+
+function changeWish(){
+ currentWish=(currentWish+1)%wishes.length;
+
+ const text=document.getElementById("wishText");
+
+ text.style.animation="none";
+ text.offsetHeight;
+ text.style.animation="appear .5s ease";
+
+ text.textContent=wishes[currentWish];
+
+ document.getElementById("wishCount").textContent=
+ "Wish "+(currentWish+1)+" / 7";
+}
+
+// NAME CHANGE
+
+function changeName(){
+ const name=document.getElementById("nameInput").value.trim();
+
+ if(!name){
+  alert("Please enter a name!");
+  return;
+ }
+
+ document.getElementById("person").textContent=name+" ❤️";
+ document.title="Merry Christmas "+name;
+
+ const url=new URL(location.href);
+ url.searchParams.set("name",name);
+ history.replaceState(null,"",url);
+}
+
+// LOAD SHARED NAME
+
+const params=new URLSearchParams(location.search);
+const savedName=params.get("name");
+
+if(savedName){
+ document.getElementById("person").textContent=savedName+" ❤️";
+ document.getElementById("nameInput").value=savedName;
+}
+
+// SHARE CARD
+
+async function shareCard(){
+ const name=document.getElementById("nameInput").value.trim();
+ const url=new URL(location.href);
+
+ if(name) url.searchParams.set("name",name);
+
+ try{
+  if(navigator.share){
+   await navigator.share({
+    title:"Merry Christmas 🎄",
+    text:"A special Christmas greeting for you ❤️",
+    url:url.href
+   });
+  }else{
+   await navigator.clipboard.writeText(url.href);
+   alert("Card link copied!");
+  }
+ }catch(e){
+  if(e.name!=="AbortError"){
+   prompt("Copy your card link:",url.href);
+  }
+ }
+}
+
+// SNOW ANIMATION
+
+for(let i=0;i<65;i++){
+ const flake=document.createElement("div");
+ flake.className="snow";
+ flake.textContent=Math.random()>.5?"❄":"✧";
+ flake.style.left=Math.random()*100+"vw";
+ flake.style.fontSize=(10+Math.random()*16)+"px";
+ flake.style.opacity=Math.random();
+ flake.style.animationDuration=(5+Math.random()*10)+"s";
+ flake.style.animationDelay=(-Math.random()*15)+"s";
+ document.body.appendChild(flake);
+}
+
+</script>
+</body>
+</html>
